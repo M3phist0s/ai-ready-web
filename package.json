@@ -1,0 +1,13 @@
+{
+  "name": "ai-ready-web",
+  "version": "1.0.0",
+  "description": "Web version of ai-ready — paste a GitHub URL, get your AI readiness score",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

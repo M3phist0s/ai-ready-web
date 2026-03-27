@@ -1,0 +1,10 @@
+name = "ai-ready-web"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[vars]
+GITHUB_TOKEN = ""
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "b54544170bf64d779388c138c6af76c9"
